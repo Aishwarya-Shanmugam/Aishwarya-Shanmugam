@@ -1,8 +1,5 @@
 <h1 align="center">Hi 👩🏻‍💼, I'm Aishwarya</h1>
-<h4 align="center">Student of Computer Applications</h4>
-<img align="Center" src="https://github.com/Aishwarya-Shanmugam/Aishwarya-Shanmugam/assets/101408286/ab002bc6-6fb9-4050-84d2-cadb82f82875">
-
-
+<h4 align="center">Student of Computer Applications</h4
 - 🌱 I'm Currently Swotting **Full Stack Development in MERN Stack from GUVI GEEK NETWORK PRIVATE LIMITED**
 
 - 📖 I regularly learn things related to programming from [https://www.w3schools.com/ , https://www.geeksforgeeks.org/](https://www.w3schools.com/ , https://www.geeksforgeeks.org/)
