@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👩🏻‍💼, I'm Aishwarya</h1>
-<h4 align="center">Student of Computer Applications</h4
-- 🌱 I'm Currently Swotting **Full Stack Development in MERN Stack from GUVI GEEK NETWORK PRIVATE LIMITED**
+<h4 align="center">Student of Data Science</h4
+- 🌱 I'm Currently Swotting ** Masters in Data Science in University of Chester**
 
 - 📖 I regularly learn things related to programming from [https://www.w3schools.com/ , https://www.geeksforgeeks.org/](https://www.w3schools.com/ , https://www.geeksforgeeks.org/)
 
 - 💬 Ask me about **Python, HTML, CSS, JavaScript**
 
-- 📫 To reach me Mail to this - **aishwaryajune6@gmail.com** , LinkedIn Profile *https://www.linkedin.com/in/aishwaryajune6/*
+- 📫 To reach me Mail to this - **aishwaryajune6@gmail.com** , LinkedIn Profile *https://www.linkedin.com/in/aishwaryashanmugam/*
 
 - ⚡ Fun fact **People think me extrovert, But i am ambivert Person Who can balance both at eventual Timings.**
 
